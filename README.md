@@ -1,4 +1,4 @@
-# K-REGEN </BR>
+# KÖREGEN </BR>
 AI Platform for Autonomous Border Surveillance &amp; Intrusion Detection KÖREGEN: An Old Turkish term meaning "the sharp-eyed, all-seeing guardian."</BR>
 
 </BR>
